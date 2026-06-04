@@ -1,3 +1,0 @@
-## User settings
-xcuserdata/
-*.xcodeproj/xcuserdata/
