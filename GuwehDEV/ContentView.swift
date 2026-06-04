@@ -15,6 +15,10 @@ struct ContentView: View {
                 .foregroundStyle(.tint)
             Text("Hello, world!")
             Text("Hello, idk when this is happen")
+            
+            Text("AKU DEV A - BUAH PALING MANIS")
+            
+            Text("BLIL")
         }
         .padding()
     }
