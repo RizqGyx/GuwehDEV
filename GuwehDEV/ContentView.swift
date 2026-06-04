@@ -21,6 +21,7 @@ struct ContentView: View {
             Text("BLIL")
             
             Text("AKU DEV B")
+            Text("Ini Aku DEV A")
         }
         .padding()
     }
